@@ -1,0 +1,23 @@
+Project: Splunk Fundamentals and Search Lab
+
+Date: 18-06-2026
+
+Objective:
+Learn the fundamentals of Splunk and understand how logs are stored and analyzed.
+
+Activities Performed:
+
+* Explored indexes using index=*
+* Examined host, source and sourcetype fields
+* Counted events using stats count
+* Identified top hosts
+* Visualized events using timechart
+* Reviewed index event counts
+
+Tools Used:
+
+* Splunk Enterprise 10.4
+* DetectionLab
+
+Outcome:
+Successfully understood Splunk indexes, fields, statistical commands and visualization techniques that form the basis for SOC investigations.
